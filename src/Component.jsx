@@ -2,8 +2,9 @@
 const Component = (props) => {
   return (
     <div>
-      <p>Hello,{props.name}</p>
-      <p>You are {props.age} years old</p>
+      <p>Name: {props.title}</p>
+      <p>Description:{props.description}</p>
+      <img src={props.image} alt="" />
     </div>
   );
 };
