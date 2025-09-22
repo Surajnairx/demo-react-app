@@ -5,6 +5,11 @@ import "./App.css";
 
 function App() {
   const [count, setCount] = useState(0);
+  const reactDescription = ["Fundamental", "Crucial", "Core"];
+
+  function genRandomNumber(max) {
+    return Math.floor(Math.random() * (max + 1));
+  }
 
   function Header() {
     return (
@@ -17,7 +22,10 @@ function App() {
             <img src={reactLogo} className="logo react" alt="React logo" />
           </a>
         </div>
-        <h1>Vite + React</h1>
+        <h1>
+          Generating Random React Concepts :{" "}
+          {reactDescription[genRandomNumber(2)]}
+        </h1>
       </>
     );
   }
