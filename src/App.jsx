@@ -1,6 +1,7 @@
 import { useState } from "react";
 import reactAssetLogo from "./assets/react.svg";
 import viteAssetLogo from "/vite.svg";
+import Component from "./assets/Component";
 import "./App.css";
 
 function App() {
@@ -44,6 +45,14 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <ul>
+        <Component name="Rinzler" age="100" />
+        <Component name="Rinzler" age="100" />
+        <Component name="Rinzler" age="100" />
+        <Component name="Rinzler" age="100" />
+        <Component name="Rinzler" age="100" />
+        <Component name="Rinzler" age="100" />
+      </ul>
     </>
   );
 }
