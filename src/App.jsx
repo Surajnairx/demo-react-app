@@ -1,12 +1,11 @@
-import { useState } from "react";
 import reactAssetLogo from "./assets/react.svg";
 import viteAssetLogo from "/vite.svg";
-import Component from "./Component";
+import Component from "./components/Component";
 import { data } from "./data/data";
 import "./App.css";
+import Button from "./components/Button";
 
 function App() {
-  const [count, setCount] = useState(0);
   const reactDescription = ["Fundamental", "Crucial", "Core"];
 
   function genRandomNumber(max) {
@@ -35,14 +34,7 @@ function App() {
   return (
     <>
       <Header />
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
+
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
@@ -69,6 +61,19 @@ function App() {
           image={data[4].image}
         />
       </ul>
+      <div
+        style={{
+          display: "flex",
+          gap: "2rem",
+          justifyContent: "space-around",
+        }}
+      >
+        <Button>Component</Button>
+        <Button>Component</Button>
+        <Button>Component</Button>
+        <Button>Component</Button>
+        <Button>Component</Button>
+      </div>
     </>
   );
 }
